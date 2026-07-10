@@ -89,6 +89,7 @@ function App() {
           <Projects />
           <Credentials />
           <Contact />
+          <Footer />
       </div>
   );
 }

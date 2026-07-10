@@ -65,7 +65,7 @@ const role = useRotatingText([
         </a>
 
         <a
-            href="https://drive.google.com/file/d/16cTYs5PwpzVzDgT93F_fTQwlyej2wQ4h/view?usp=sharing"
+            href="https://drive.google.com/file/d/1JUjg4hnoOSPYQmioY2VaxqJH2EhjRL_g/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="
